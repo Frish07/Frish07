@@ -38,10 +38,10 @@ I build apps, tools, and mods. Explore my open-source projects below.
       <img src="assets/repositories/5-light-a65f879ebb23.svg" alt="Minecraft-Fullbright-for-Embeddium — 1 stars" width="49%">
     </picture>
   </a>
-  <a href="https://github.com/Frish07/VideoEditor">
+  <a href="https://github.com/Frish07/MineHost">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/repositories/6-dark-2a546ffaa54f.svg">
-      <img src="assets/repositories/6-light-5e6a75a5295d.svg" alt="VideoEditor — 1 stars" width="49%">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/repositories/6-dark-a76a2eb6ce89.svg">
+      <img src="assets/repositories/6-light-1b0dd3ebe7ec.svg" alt="MineHost — 1 stars" width="49%">
     </picture>
   </a>
 </p>
